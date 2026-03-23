@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b74b29c20879bb43b7f1653431cdab7, type: 3}
+  m_Name: "SI_Unlock_\u5723\u5251"
+  m_EditorClassIdentifier: 
+  itemId: unlock_skill_holy_sword
+  displayName: "\u5723\u5251\uFF08\u89E3\u9501\u62BD\u53D6\uFF09"
+  description: "\u6C38\u4E45\uFF1A\u62BD\u53D6\u6280\u80FD\u4E2D\u53EF\u4EE5\u9009\u62E9\u3010\u5723\u5251\u3011\u53CA\u5176\u5206\u652F"
+  icon: {fileID: 5718734400330914717, guid: 1c850a4efee19994ab69a0ae1863d2b3, type: 3}
+  currencyType: 0
+  price: 800
+  rewardType: 0
+  rewardAmount: 0
+  rewardSkill: {fileID: 11400000, guid: cadd1c5a43a314d4dbd780625716eae0, type: 2}
+  onlyBuyOnce: 1
+  priceCoin: 0
+  unlockSkill: {fileID: 0}

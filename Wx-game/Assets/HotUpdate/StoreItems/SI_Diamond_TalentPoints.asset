@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b74b29c20879bb43b7f1653431cdab7, type: 3}
+  m_Name: SI_Diamond_TalentPoints
+  m_EditorClassIdentifier: 
+  itemId: diamond_buy_talent_points_5
+  displayName: "\u94BB\u77F3\u8D2D\u4E70\u6280\u80FD\u70B9"
+  description: "\u83B7\u5F97 5 \u6280\u80FD\u70B9"
+  icon: {fileID: 21300000, guid: 4bd751170cfcfaf47862a91b4088da0f, type: 3}
+  currencyType: 1
+  price: 10
+  rewardType: 3
+  rewardAmount: 5
+  rewardSkill: {fileID: 0}
+  onlyBuyOnce: 0
+  priceCoin: 0
+  unlockSkill: {fileID: 0}

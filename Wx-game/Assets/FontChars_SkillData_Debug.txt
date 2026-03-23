@@ -1,0 +1,98 @@
+# SkillData debug
+Count=32
+- Assets/HotUpdate/Data/SkillData/光柱/光柱 1.asset | assetName=光柱 1 | skillNameLen=2 | descLen=12
+  skillName: 光柱
+  description: 增加光柱百分之15的伤害
+- Assets/HotUpdate/Data/SkillData/光柱/光柱 2.asset | assetName=光柱 2 | skillNameLen=2 | descLen=12
+  skillName: 光柱
+  description: 增大光柱百分之15的范围
+- Assets/HotUpdate/Data/SkillData/光柱/光柱 3.asset | assetName=光柱 3 | skillNameLen=2 | descLen=13
+  skillName: 光柱
+  description: 光柱的释放间隔减少0.3秒
+- Assets/HotUpdate/Data/SkillData/光柱/光柱.asset | assetName=光柱 | skillNameLen=2 | descLen=16
+  skillName: 光柱
+  description: 每隔一段时间召唤一段光柱攻击敌人
+- Assets/HotUpdate/Data/SkillData/全伤提升/全伤提升.asset | assetName=全伤提升 | skillNameLen=4 | descLen=7
+  skillName: 全伤提升
+  description: 所有伤害提5%
+- Assets/HotUpdate/Data/SkillData/全伤提升/全伤提升1.asset | assetName=全伤提剀1 | skillNameLen=5 | descLen=8
+  skillName: 全伤提剀1
+  description: 所有伤害再提5%
+- Assets/HotUpdate/Data/SkillData/全伤提升/全伤提升2.asset | assetName=全伤提剀2 | skillNameLen=5 | descLen=8
+  skillName: 全伤提剀2
+  description: 所有伤害再提8%
+- Assets/HotUpdate/Data/SkillData/圣剑/圣剑 1.asset | assetName=圣剑 1 | skillNameLen=3 | descLen=12
+  skillName: 圣剑1
+  description: 增加圣剑百分之10的伤害
+- Assets/HotUpdate/Data/SkillData/圣剑/圣剑 2.asset | assetName=圣剑 2 | skillNameLen=3 | descLen=12
+  skillName: 圣剑2
+  description: 增加圣剑百分之20的范围
+- Assets/HotUpdate/Data/SkillData/圣剑/圣剑 3.asset | assetName=圣剑 3 | skillNameLen=3 | descLen=14
+  skillName: 圣剑3
+  description: 减少圣剑百分之10的释放间隔
+- Assets/HotUpdate/Data/SkillData/圣剑/圣剑.asset | assetName=圣剑 | skillNameLen=2 | descLen=18
+  skillName: 圣剑
+  description: 每隔一段时间召唤一把圣剑出现攻击敌人
+- Assets/HotUpdate/Data/SkillData/增伤1.asset | assetName=增伤1 | skillNameLen=3 | descLen=10
+  skillName: 增伤1
+  description: 所有伤害提升百分之十
+- Assets/HotUpdate/Data/SkillData/子弹/快速发射1.asset | assetName=快速发射1 | skillNameLen=5 | descLen=13
+  skillName: 快速发射1
+  description: 子弹攻击速度加快百分之二十
+- Assets/HotUpdate/Data/SkillData/子弹/爆炸子弹.asset | assetName=爆炸子弹 | skillNameLen=4 | descLen=17
+  skillName: 爆炸子弹
+  description: 子弹击中敌人会发生一次爆炸造成伤害
+- Assets/HotUpdate/Data/SkillData/水魔法/水魔法.asset | assetName=水魔法 | skillNameLen=3 | descLen=15
+  skillName: 水魔法
+  description: 每三秒召唤一个水魔法阵造成伤害
+- Assets/HotUpdate/Data/SkillData/水魔法/水魔法1.asset | assetName=水魔法1 | skillNameLen=4 | descLen=12
+  skillName: 水魔法1
+  description: 增加水魔法百分之20伤害
+- Assets/HotUpdate/Data/SkillData/水魔法/水魔法2.asset | assetName=水魔法2 | skillNameLen=4 | descLen=13
+  skillName: 水魔法2
+  description: 增加水魔法百分之20的范围
+- Assets/HotUpdate/Data/SkillData/水魔法/水魔法3.asset | assetName=水魔法3 | skillNameLen=4 | descLen=14
+  skillName: 水魔法3
+  description: 减少水魔法0.2秒的释放间隔
+- Assets/HotUpdate/Data/SkillData/浪潮魔法/浪潮魔法.asset | assetName=浪潮魔法 | skillNameLen=4 | descLen=24
+  skillName: 浪潮魔法
+  description: 每隔一段时间在身体周围生成一层浪潮对敌人造成伤害
+- Assets/HotUpdate/Data/SkillData/浪潮魔法/浪潮魔法1.asset | assetName=浪潮魔法1 | skillNameLen=5 | descLen=13
+  skillName: 浪潮魔法1
+  description: 增加浪潮魔法百分之20伤害
+- Assets/HotUpdate/Data/SkillData/浪潮魔法/浪潮魔法2.asset | assetName=浪潮魔法2 | skillNameLen=5 | descLen=14
+  skillName: 浪潮魔法2
+  description: 增加浪潮魔法百分之15的范围
+- Assets/HotUpdate/Data/SkillData/浪潮魔法/浪潮魔法3.asset | assetName=浪潮魔法3 | skillNameLen=5 | descLen=14
+  skillName: 浪潮魔法3
+  description: 减少浪潮魔法0.3秒释放间隔
+- Assets/HotUpdate/Data/SkillData/移动速度/移动速度.asset | assetName=移动速度 | skillNameLen=4 | descLen=8
+  skillName: 移动速度
+  description: 移动速度提25%
+- Assets/HotUpdate/Data/SkillData/移动速度/移动速度1.asset | assetName=移动速度1 | skillNameLen=5 | descLen=9
+  skillName: 移动速度1
+  description: 移动速度再提20%
+- Assets/HotUpdate/Data/SkillData/移动速度/移动速度2.asset | assetName=移动速度2 | skillNameLen=5 | descLen=10
+  skillName: 移动速度2
+  description: 移动速度大幅提30%
+- Assets/HotUpdate/Data/SkillData/经验强化/经验强化.asset | assetName=经验强化 | skillNameLen=4 | descLen=9
+  skillName: 经验强化
+  description: 经验获取20%提升
+- Assets/HotUpdate/Data/SkillData/经验强化/经验强化1.asset | assetName=经验强剀1 | skillNameLen=5 | descLen=9
+  skillName: 经验强剀1
+  description: 经验获取提升20%
+- Assets/HotUpdate/Data/SkillData/经验强化/经验强化2.asset | assetName=经验强剀2 | skillNameLen=5 | descLen=11
+  skillName: 经验强剀2
+  description: 经验获取大幅提升30%
+- Assets/HotUpdate/Data/SkillData/雷球/雷球 1.asset | assetName=雷球 1 | skillNameLen=3 | descLen=12
+  skillName: 雷球1
+  description: 增加雷球百分之30的伤害
+- Assets/HotUpdate/Data/SkillData/雷球/雷球 2.asset | assetName=雷球 2 | skillNameLen=3 | descLen=8
+  skillName: 雷球2
+  description: 增加雷球环绕速度
+- Assets/HotUpdate/Data/SkillData/雷球/雷球 3.asset | assetName=雷球 3 | skillNameLen=3 | descLen=10
+  skillName: 雷球3
+  description: 增加一个环绕自身雷球
+- Assets/HotUpdate/Data/SkillData/雷球/雷球.asset | assetName=雷球 | skillNameLen=2 | descLen=13
+  skillName: 雷球
+  description: 召唤一个围绕自身旋转的雷球

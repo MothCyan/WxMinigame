@@ -1,0 +1,188 @@
+[
+  {
+    "id": 2001,
+    "description": "普攻伤害提升5%",
+    "key": "Global_NormalAttackAmp",
+    "value": 0.05
+  },
+  {
+    "id": 2002,
+    "description": "普攻伤害再提升5%",
+    "key": "Global_NormalAttackAmp",
+    "value": 0.05
+  },
+  {
+    "id": 2003,
+    "description": "攻击速度提升8%",
+    "key": "Global_AttackspeedAmp",
+    "value": 0.08
+  },
+  {
+    "id": 2004,
+    "description": "攻击速度再提升8%",
+    "key": "Global_AttackspeedAmp",
+    "value": 0.08
+  },
+  {
+    "id": 2005,
+    "description": "普攻伤害大幅提升10%",
+    "key": "Global_NormalAttackAmp",
+    "value": 0.1
+  },
+  {
+    "id": 2011,
+    "description": "所有伤害提升3%",
+    "key": "Global_AttackPowerAmp",
+    "value": 0.03
+  },
+  {
+    "id": 2012,
+    "description": "所有伤害再提升3%",
+    "key": "Global_AttackPowerAmp",
+    "value": 0.03
+  },
+  {
+    "id": 2013,
+    "description": "移动速度提升8%",
+    "key": "Global_MoveSpeedAmp",
+    "value": 0.08
+  },
+  {
+    "id": 2014,
+    "description": "移动速度再提升8%",
+    "key": "Global_MoveSpeedAmp",
+    "value": 0.08
+  },
+  {
+    "id": 2015,
+    "description": "所有伤害大幅提升5%",
+    "key": "Global_AttackPowerAmp",
+    "value": 0.05
+  },
+  {
+    "id": 2016,
+    "description": "经验获取效率提升10%",
+    "key": "Global_ExpAmp",
+    "value": 0.1
+  },
+  {
+    "id": 2017,
+    "description": "经验获取效率再提升10%",
+    "key": "Global_ExpAmp",
+    "value": 0.1
+  },
+  {
+    "id": 2018,
+    "description": "经验获取效率大幅提升15%",
+    "key": "Global_ExpAmp",
+    "value": 0.15
+  },
+  {
+    "id": 2019,
+    "description": "移动速度大幅提升10%",
+    "key": "Global_MoveSpeedAmp",
+    "value": 0.1
+  },
+  {
+    "id": 2020,
+    "description": "全伤害大幅提升5%",
+    "key": "Global_AllHurtAmp",
+    "value": 0.05
+  },
+  {
+    "id": 2021,
+    "description": "远程技能伤害提升5%",
+    "key": "Global_RemoteskillsAmp",
+    "value": 0.05
+  },
+  {
+    "id": 2022,
+    "description": "水魔法伤害提升8%",
+    "key": "Talent_水魔法_HurtAmp",
+    "value": 0.08
+  },
+  {
+    "id": 2023,
+    "description": "浪潮魔法伤害提升8%",
+    "key": "Talent_浪潮魔法_HurtAmp",
+    "value": 0.08
+  },
+  {
+    "id": 2024,
+    "description": "水魔法攻击范围提升10%",
+    "key": "Talent_水魔法_Scale",
+    "value": 0.1
+  },
+  {
+    "id": 2025,
+    "description": "浪潮魔法攻击范围提升10%",
+    "key": "Talent_浪潮魔法_Scale",
+    "value": 0.1
+  },
+  {
+    "id": 2026,
+    "description": "光柱伤害提升8%",
+    "key": "Talent_光柱_HurtAmp",
+    "value": 0.08
+  },
+  {
+    "id": 2027,
+    "description": "光柱攻击范围提升10%",
+    "key": "Talent_光柱_Scale",
+    "value": 0.1
+  },
+  {
+    "id": 2028,
+    "description": "远程技能伤害再提升5%",
+    "key": "Global_RemoteskillsAmp",
+    "value": 0.05
+  },
+  {
+    "id": 2031,
+    "description": "近程技能伤害提升5%",
+    "key": "Global_ShortrangeSkillAmp",
+    "value": 0.05
+  },
+  {
+    "id": 2032,
+    "description": "圣剑伤害提升8%",
+    "key": "Talent_圣剑_HurtAmp",
+    "value": 0.08
+  },
+  {
+    "id": 2033,
+    "description": "雷球伤害提升8%",
+    "key": "Talent_雷球_HurtAmp",
+    "value": 0.08
+  },
+  {
+    "id": 2034,
+    "description": "圣剑攻击范围提升10%",
+    "key": "Talent_圣剑_Scale",
+    "value": 0.1
+  },
+  {
+    "id": 2035,
+    "description": "雷球环绕速度提升10%",
+    "key": "Talent_雷球_AttackSpeed",
+    "value": 0.1
+  },
+  {
+    "id": 2036,
+    "description": "近程技能伤害再提升5%",
+    "key": "Global_ShortrangeSkillAmp",
+    "value": 0.05
+  },
+  {
+    "id": 2037,
+    "description": "圣剑冷却缩减5%",
+    "key": "Talent_圣剑_AttackSpeed",
+    "value": 0.05
+  },
+  {
+    "id": 2038,
+    "description": "雷球攻击范围提升10%",
+    "key": "Talent_雷球_Scale",
+    "value": 0.1
+  }
+]

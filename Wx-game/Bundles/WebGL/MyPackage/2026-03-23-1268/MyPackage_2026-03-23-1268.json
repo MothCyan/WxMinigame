@@ -1,0 +1,1624 @@
+{
+    "FileVersion": "2025.9.30",
+    "EnableAddressable": true,
+    "SupportExtensionless": true,
+    "LocationToLower": false,
+    "IncludeAssetGUID": false,
+    "ReplaceAssetPathWithAddress": false,
+    "OutputNameStyle": 0,
+    "BuildBundleType": 2,
+    "BuildPipeline": "ScriptableBuildPipeline",
+    "PackageName": "MyPackage",
+    "PackageVersion": "2026-03-23-1268",
+    "PackageNote": "2026/3/23 21:08:38",
+    "AssetList": [
+        {
+            "Address": "BatData",
+            "AssetPath": "Assets/HotUpdate/Data/EnemyData/BatData.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 0,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "FloatingEnemyData_SO",
+            "AssetPath": "Assets/HotUpdate/Data/EnemyData/FloatingEnemyData_SO.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 0,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "NormalEnemyData",
+            "AssetPath": "Assets/HotUpdate/Data/EnemyData/NormalEnemyData.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 0,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "demo_tbitem",
+            "AssetPath": "Assets/HotUpdate/Data/JSON/demo_tbitem.json",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "skill_tbskill",
+            "AssetPath": "Assets/HotUpdate/Data/JSON/skill_tbskill.json",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "talent_tbtalent",
+            "AssetPath": "Assets/HotUpdate/Data/JSON/talent_tbtalent.json",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "光柱 1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/光柱/光柱 1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 3,
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "光柱 2",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/光柱/光柱 2.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 3,
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "光柱 3",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/光柱/光柱 3.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 3,
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "光柱",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/光柱/光柱.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 3,
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "全伤提升",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/全伤提升/全伤提升.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 4,
+            "DependBundleIDs": [
+                48
+            ]
+        },
+        {
+            "Address": "全伤提升1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/全伤提升/全伤提升1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 4,
+            "DependBundleIDs": [
+                48
+            ]
+        },
+        {
+            "Address": "全伤提升2",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/全伤提升/全伤提升2.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 4,
+            "DependBundleIDs": [
+                48
+            ]
+        },
+        {
+            "Address": "圣剑 1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/圣剑/圣剑 1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 5,
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "圣剑 2",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/圣剑/圣剑 2.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 5,
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "圣剑 3",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/圣剑/圣剑 3.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 5,
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "圣剑",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/圣剑/圣剑.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 5,
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "增伤1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/增伤1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 2,
+            "DependBundleIDs": [
+                40
+            ]
+        },
+        {
+            "Address": "快速发射1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/子弹/快速发射1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": [
+                28
+            ]
+        },
+        {
+            "Address": "爆炸子弹",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/子弹/爆炸子弹.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": [
+                27
+            ]
+        },
+        {
+            "Address": "水魔法",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/水魔法/水魔法.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 7,
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "Address": "水魔法1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/水魔法/水魔法1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 7,
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "Address": "水魔法2",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/水魔法/水魔法2.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 7,
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "Address": "水魔法3",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/水魔法/水魔法3.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 7,
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "Address": "浪潮魔法",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/浪潮魔法/浪潮魔法.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "Address": "浪潮魔法1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/浪潮魔法/浪潮魔法1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "Address": "浪潮魔法2",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/浪潮魔法/浪潮魔法2.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "Address": "浪潮魔法3",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/浪潮魔法/浪潮魔法3.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "Address": "移动速度",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/移动速度/移动速度.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 9,
+            "DependBundleIDs": [
+                48
+            ]
+        },
+        {
+            "Address": "移动速度1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/移动速度/移动速度1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 9,
+            "DependBundleIDs": [
+                48
+            ]
+        },
+        {
+            "Address": "移动速度2",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/移动速度/移动速度2.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 9,
+            "DependBundleIDs": [
+                48
+            ]
+        },
+        {
+            "Address": "经验强化",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/经验强化/经验强化.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": [
+                45
+            ]
+        },
+        {
+            "Address": "经验强化1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/经验强化/经验强化1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": [
+                45
+            ]
+        },
+        {
+            "Address": "经验强化2",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/经验强化/经验强化2.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": [
+                45
+            ]
+        },
+        {
+            "Address": "雷球 1",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/雷球/雷球 1.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 11,
+            "DependBundleIDs": [
+                30
+            ]
+        },
+        {
+            "Address": "雷球 2",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/雷球/雷球 2.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 11,
+            "DependBundleIDs": [
+                30
+            ]
+        },
+        {
+            "Address": "雷球 3",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/雷球/雷球 3.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 11,
+            "DependBundleIDs": [
+                30
+            ]
+        },
+        {
+            "Address": "雷球",
+            "AssetPath": "Assets/HotUpdate/Data/SkillData/雷球/雷球.asset",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 11,
+            "DependBundleIDs": [
+                30
+            ]
+        },
+        {
+            "Address": "mscorlib.dll",
+            "AssetPath": "Assets/HotUpdate/DLL/AOT/mscorlib.dll.bytes",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 13,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Unity.InputSystem.dll",
+            "AssetPath": "Assets/HotUpdate/DLL/AOT/Unity.InputSystem.dll.bytes",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 13,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "UnityEngine.CoreModule.dll",
+            "AssetPath": "Assets/HotUpdate/DLL/AOT/UnityEngine.CoreModule.dll.bytes",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 13,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "UnityEngine.Physics2DModule.dll",
+            "AssetPath": "Assets/HotUpdate/DLL/AOT/UnityEngine.Physics2DModule.dll.bytes",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 13,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "YooAsset.dll",
+            "AssetPath": "Assets/HotUpdate/DLL/AOT/YooAsset.dll.bytes",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 13,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Hotupdate.dll",
+            "AssetPath": "Assets/HotUpdate/DLL/Hotupdate.dll.bytes",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 12,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "NormalBullet",
+            "AssetPath": "Assets/HotUpdate/Prefs/Bullet/NormalBullet.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": [
+                23,
+                28,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "PongBullet",
+            "AssetPath": "Assets/HotUpdate/Prefs/Bullet/PongBullet.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": [
+                23,
+                29,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Bat",
+            "AssetPath": "Assets/HotUpdate/Prefs/Enemy/Bat.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 16,
+            "DependBundleIDs": [
+                0,
+                23,
+                31,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "FloatingEnemy",
+            "AssetPath": "Assets/HotUpdate/Prefs/Enemy/FloatingEnemy.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 16,
+            "DependBundleIDs": [
+                0,
+                23,
+                24,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "NormalEnemy",
+            "AssetPath": "Assets/HotUpdate/Prefs/Enemy/NormalEnemy.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 16,
+            "DependBundleIDs": [
+                0,
+                23,
+                32,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "ExpOrb",
+            "AssetPath": "Assets/HotUpdate/Prefs/EXP/ExpOrb.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 17,
+            "DependBundleIDs": [
+                48,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "HpItem",
+            "AssetPath": "Assets/HotUpdate/Prefs/EXP/HpItem.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 17,
+            "DependBundleIDs": [
+                47,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "GameRoot",
+            "AssetPath": "Assets/HotUpdate/Prefs/GameRoot.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 14,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "HurtText",
+            "AssetPath": "Assets/HotUpdate/Prefs/HurtText/HurtText.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 18,
+            "DependBundleIDs": [
+                23,
+                33,
+                53
+            ]
+        },
+        {
+            "Address": "PoolManager",
+            "AssetPath": "Assets/HotUpdate/Prefs/Manager/PoolManager.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 19,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Pong1",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Pong1.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                26,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill1",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill1.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                36,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill10",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill10.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                39,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill11",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill11.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                41,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill12",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill12.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                30,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill2",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill2.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                36,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill3",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill3.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                36,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill4",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill4.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                36,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill5",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill5.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                36,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill6",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill6.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                36,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill7",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill7.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                36,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill8",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill8.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                38,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "Skill9",
+            "AssetPath": "Assets/HotUpdate/Prefs/Skill/Skill9.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 20,
+            "DependBundleIDs": [
+                23,
+                43,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "ChooseSkillPanel",
+            "AssetPath": "Assets/HotUpdate/Prefs/UI/ChooseSkillPanel.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 21,
+            "DependBundleIDs": [
+                24,
+                25,
+                30,
+                33,
+                36,
+                37,
+                53
+            ]
+        },
+        {
+            "Address": "GameOverPanel",
+            "AssetPath": "Assets/HotUpdate/Prefs/UI/GameOverPanel.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 21,
+            "DependBundleIDs": [
+                24,
+                33,
+                37,
+                45,
+                53
+            ]
+        },
+        {
+            "Address": "MainPanel",
+            "AssetPath": "Assets/HotUpdate/Prefs/UI/MainPanel.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 21,
+            "DependBundleIDs": [
+                24,
+                33,
+                37,
+                53
+            ]
+        },
+        {
+            "Address": "StorePanel",
+            "AssetPath": "Assets/HotUpdate/Prefs/UI/StorePanel.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 21,
+            "DependBundleIDs": [
+                5,
+                11,
+                24,
+                30,
+                33,
+                37,
+                42,
+                49,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "TalentNodePanel",
+            "AssetPath": "Assets/HotUpdate/Prefs/UI/TalentNodePanel.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 21,
+            "DependBundleIDs": [
+                24,
+                33,
+                37,
+                53
+            ]
+        },
+        {
+            "Address": "TalentPanel",
+            "AssetPath": "Assets/HotUpdate/Prefs/UI/TalentPanel.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 21,
+            "DependBundleIDs": [
+                24,
+                33,
+                37,
+                48,
+                53
+            ]
+        },
+        {
+            "Address": "TestPanel",
+            "AssetPath": "Assets/HotUpdate/Prefs/UI/TestPanel.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 21,
+            "DependBundleIDs": [
+                33,
+                53
+            ]
+        },
+        {
+            "Address": "TestPanel2",
+            "AssetPath": "Assets/HotUpdate/Prefs/UI/TestPanel2.prefab",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 21,
+            "DependBundleIDs": [
+                53
+            ]
+        },
+        {
+            "Address": "GameScene",
+            "AssetPath": "Assets/HotUpdate/Scenes/GameScene.unity",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 22,
+            "DependBundleIDs": [
+                19,
+                23,
+                33,
+                34,
+                35,
+                44,
+                46,
+                50,
+                51,
+                52,
+                53
+            ]
+        },
+        {
+            "Address": "MainScene",
+            "AssetPath": "Assets/HotUpdate/Scenes/MainScene.unity",
+            "AssetGUID": "",
+            "AssetTags": [],
+            "BundleID": 22,
+            "DependBundleIDs": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                21,
+                24,
+                27,
+                28,
+                30,
+                33,
+                36,
+                37,
+                40,
+                42,
+                45,
+                48,
+                52,
+                53
+            ]
+        }
+    ],
+    "BundleList": [
+        {
+            "BundleName": "assets_hotupdate_data_enemydata.bundle",
+            "UnityCRC": 3479368946,
+            "FileHash": "c59db865eb3f121c57b548f9c524b411",
+            "FileCRC": 3639641267,
+            "FileSize": 1982,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_hotupdate_data_json.bundle",
+            "UnityCRC": 41358161,
+            "FileHash": "4ad8160308c4ca957315b90a1679c068",
+            "FileCRC": 2887562583,
+            "FileSize": 2743,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata.bundle",
+            "UnityCRC": 2785095528,
+            "FileHash": "867ec60b102f1d8e4ae5b43f3f7d7c5d",
+            "FileCRC": 1313662228,
+            "FileSize": 2181,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                40
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata_光柱.bundle",
+            "UnityCRC": 2687659932,
+            "FileHash": "6f10d7a706c47956203ee5be76d24cbb",
+            "FileCRC": 2655224778,
+            "FileSize": 2450,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata_全伤提升.bundle",
+            "UnityCRC": 109109767,
+            "FileHash": "f4c42401a3562e2968b47ee7eb2b7ae7",
+            "FileCRC": 807553720,
+            "FileSize": 2316,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                48
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata_圣剑.bundle",
+            "UnityCRC": 2712472886,
+            "FileHash": "50fdaec66e7cb188270014e6254dea1f",
+            "FileCRC": 3940183340,
+            "FileSize": 2462,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata_子弹.bundle",
+            "UnityCRC": 2936588208,
+            "FileHash": "d1dbef7e6492fecee07779ba22f6ec81",
+            "FileCRC": 4003232318,
+            "FileSize": 2393,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                27,
+                28
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata_水魔法.bundle",
+            "UnityCRC": 1086024074,
+            "FileHash": "d4905b56f48e7781d0754822cb486887",
+            "FileCRC": 2389541879,
+            "FileSize": 2452,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata_浪潮魔法.bundle",
+            "UnityCRC": 3783025412,
+            "FileHash": "fa6f2e0096332afb73b7cb47359ad695",
+            "FileCRC": 136493918,
+            "FileSize": 2497,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                36
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata_移动速度.bundle",
+            "UnityCRC": 1209931158,
+            "FileHash": "11891f4cf5eceb1582ad8cbc4961ce2b",
+            "FileCRC": 1304064850,
+            "FileSize": 2303,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                48
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata_经验强化.bundle",
+            "UnityCRC": 1223832331,
+            "FileHash": "5eedc3832d575d0f48d89d5ef2a03563",
+            "FileCRC": 108400111,
+            "FileSize": 2333,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                45
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_data_skilldata_雷球.bundle",
+            "UnityCRC": 2658044107,
+            "FileHash": "e785edb5cb74226895205133b695343d",
+            "FileCRC": 3964294992,
+            "FileSize": 2433,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                30
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_dll.bundle",
+            "UnityCRC": 743445283,
+            "FileHash": "69643cb52e08befd1ce517a360f1f62f",
+            "FileCRC": 2341700664,
+            "FileSize": 55334,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_hotupdate_dll_aot.bundle",
+            "UnityCRC": 1453763149,
+            "FileHash": "b184b16328c4940454d4db08bad38e26",
+            "FileCRC": 1015141362,
+            "FileSize": 1794206,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_hotupdate_prefs.bundle",
+            "UnityCRC": 2081184278,
+            "FileHash": "a5ae193f37737f99dffbafa426cdb639",
+            "FileCRC": 4228839639,
+            "FileSize": 2317,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_hotupdate_prefs_bullet.bundle",
+            "UnityCRC": 1541720065,
+            "FileHash": "b734573cb041cefd15d5d85188c43fc4",
+            "FileCRC": 2204219766,
+            "FileSize": 5889,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                23,
+                24,
+                26,
+                28,
+                29,
+                30,
+                31,
+                32,
+                36,
+                38,
+                39,
+                41,
+                43,
+                44,
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_prefs_enemy.bundle",
+            "UnityCRC": 2215371615,
+            "FileHash": "7698fd1291c71e8fa6b1ccdf5e1520fe",
+            "FileCRC": 2631148251,
+            "FileSize": 6447,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                0,
+                23,
+                24,
+                26,
+                28,
+                29,
+                30,
+                31,
+                32,
+                36,
+                38,
+                39,
+                41,
+                43,
+                44,
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_prefs_exp.bundle",
+            "UnityCRC": 3014185259,
+            "FileHash": "326c95a3fcd2a639615a48ce98462186",
+            "FileCRC": 3628717318,
+            "FileSize": 4838,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                47,
+                48,
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_prefs_hurttext.bundle",
+            "UnityCRC": 2355317410,
+            "FileHash": "0fb6faedf5d9eed9c4f616f4ec6717af",
+            "FileCRC": 961265657,
+            "FileSize": 6987,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                23,
+                24,
+                26,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                36,
+                38,
+                39,
+                41,
+                43,
+                44,
+                53
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_prefs_manager.bundle",
+            "UnityCRC": 2642098921,
+            "FileHash": "e09281f4d41ec44a3bc40163707b5fe9",
+            "FileCRC": 1442376898,
+            "FileSize": 2350,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_hotupdate_prefs_skill.bundle",
+            "UnityCRC": 2202449394,
+            "FileHash": "e4b152c449297a494ab5bd06ed816b35",
+            "FileCRC": 1666571662,
+            "FileSize": 8392,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                23,
+                24,
+                26,
+                28,
+                29,
+                30,
+                31,
+                32,
+                36,
+                38,
+                39,
+                41,
+                43,
+                44,
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_prefs_ui.bundle",
+            "UnityCRC": 2590220251,
+            "FileHash": "01f3836f6851c351df0ba53c15686f0e",
+            "FileCRC": 618664162,
+            "FileSize": 39097,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                5,
+                11,
+                24,
+                25,
+                30,
+                33,
+                36,
+                37,
+                42,
+                45,
+                48,
+                49,
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "assets_hotupdate_scenes.bundle",
+            "UnityCRC": 264151099,
+            "FileHash": "6b58c11542bc02700c693f4655d07169",
+            "FileCRC": 2044956006,
+            "FileSize": 88865,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                23,
+                24,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                48,
+                50,
+                51,
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "share_assets_animation.bundle",
+            "UnityCRC": 2921703857,
+            "FileHash": "43f6e92dd76e3cd022fe4f728e82e571",
+            "FileCRC": 3941514347,
+            "FileSize": 19229,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                24,
+                26,
+                28,
+                29,
+                30,
+                31,
+                32,
+                36,
+                38,
+                39,
+                41,
+                43,
+                44
+            ]
+        },
+        {
+            "BundleName": "share_assets_art.bundle",
+            "UnityCRC": 1898345775,
+            "FileHash": "f159a0d9d6afa697f548ffda52fe46d3",
+            "FileCRC": 2319173462,
+            "FileSize": 1405850,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_borders_v1.bundle",
+            "UnityCRC": 3555494955,
+            "FileHash": "02a9cfbd2fa529058d48f664cada4ff9",
+            "FileCRC": 2842560399,
+            "FileSize": 4355,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_bullet_explosions_pack_explosion-1-g.bundle",
+            "UnityCRC": 2351820413,
+            "FileHash": "63bb59072d4cac374dab4fc4ff9aa0ab",
+            "FileCRC": 3756698282,
+            "FileSize": 9491,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_bullet_explosions_pack_explosion-1-g_sprites.bundle",
+            "UnityCRC": 4070625534,
+            "FileHash": "c4738397d523cbeae9a6d3768a83ccf5",
+            "FileCRC": 75877822,
+            "FileSize": 5132,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_bullet_minipack_1.bundle",
+            "UnityCRC": 1543964501,
+            "FileHash": "78f758403dd5369e04fa653a5356cf29",
+            "FileCRC": 231721286,
+            "FileSize": 8392,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_bullet_minipack_2.bundle",
+            "UnityCRC": 3125407134,
+            "FileHash": "c9232b13edb821b284cb883434bc46f7",
+            "FileCRC": 848211178,
+            "FileSize": 8329,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_effects_pack_14_1.bundle",
+            "UnityCRC": 1465299062,
+            "FileHash": "958029e649ee10e1763e3411ab830d68",
+            "FileCRC": 1127805855,
+            "FileSize": 48092,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_enemy_enemy_single_winter_canines.bundle",
+            "UnityCRC": 2079087133,
+            "FileHash": "c4677e91695be5ecf8e28cf5bf7814a6",
+            "FileCRC": 4250303059,
+            "FileSize": 7708,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_enemy_enemy_single_winter_canines_canines.bundle",
+            "UnityCRC": 3407203704,
+            "FileHash": "b08dd5a6de69bbe0dbe4b1b383f351db",
+            "FileCRC": 653827837,
+            "FileSize": 8957,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_font.bundle",
+            "UnityCRC": 857124851,
+            "FileHash": "6be116d803444a30719d6e92a4d1afd5",
+            "FileCRC": 335994911,
+            "FileSize": 8070280,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                53
+            ]
+        },
+        {
+            "BundleName": "share_assets_art_map.bundle",
+            "UnityCRC": 347059682,
+            "FileHash": "b193297dd30558831329911d4c7ea60a",
+            "FileCRC": 1304045208,
+            "FileSize": 41105,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_normal.bundle",
+            "UnityCRC": 1114248990,
+            "FileHash": "6acc8d3c2d7e6f97076fc10013fdf157",
+            "FileCRC": 3552739550,
+            "FileSize": 116287,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_pixel_holy_spell_effect_32x32_pack_3.bundle",
+            "UnityCRC": 40547606,
+            "FileHash": "9165e974d2e8c783d3f32baff448555f",
+            "FileCRC": 2757043386,
+            "FileSize": 200774,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_pixelartgui_textures_buttons.bundle",
+            "UnityCRC": 1358273937,
+            "FileHash": "6e934c39ed609aa71980ac35e407a85a",
+            "FileCRC": 2090699970,
+            "FileSize": 4792,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_pixelholyeffectspack01_v1_1_heavensfury_frames.bundle",
+            "UnityCRC": 2380138873,
+            "FileHash": "83220923f6a1831d88c57f3f8e074b3d",
+            "FileCRC": 2458269818,
+            "FileSize": 16350,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_pixelholyeffectspack01_v1_1_holyshield_frames.bundle",
+            "UnityCRC": 3002749991,
+            "FileHash": "1ec375150c7803635033198171bcb184",
+            "FileCRC": 2856632118,
+            "FileSize": 17434,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_pixelholyeffectspack01_v1_1_holyslash_c_frames.bundle",
+            "UnityCRC": 4102436321,
+            "FileHash": "481684b55f4a9527d0f436458bf52b0d",
+            "FileCRC": 773794419,
+            "FileSize": 5618,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_pixelholyeffectspack01_v1_1_smite_frames.bundle",
+            "UnityCRC": 2741935823,
+            "FileHash": "b9921f7637e56d56cbe344d2d6fbe317",
+            "FileCRC": 1928725069,
+            "FileSize": 13354,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_pixelholyeffectspack01_v1_1_swordofjustice_aseprite_(raw).bundle",
+            "UnityCRC": 3030499528,
+            "FileHash": "330f579fccf8e16bcb0b94a3589d142c",
+            "FileCRC": 1312526446,
+            "FileSize": 24841,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "share_assets_art_pixelholyeffectspack01_v1_1_swordofjustice_frames.bundle",
+            "UnityCRC": 3514761431,
+            "FileHash": "c636f9db442e3f5bf578d2e4d811e940",
+            "FileCRC": 1059078702,
+            "FileSize": 17275,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_player.bundle",
+            "UnityCRC": 2629579215,
+            "FileHash": "364695c648cf7ecd57ecd64a10508b04",
+            "FileCRC": 3230157783,
+            "FileSize": 446936,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_process_ui_01_slider.bundle",
+            "UnityCRC": 2572656333,
+            "FileHash": "4dc5097bf70701f2e331ac8701bbcfc5",
+            "FileCRC": 1986364901,
+            "FileSize": 6669,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_process_ui_06_wzry.bundle",
+            "UnityCRC": 2824235158,
+            "FileHash": "891e4e22bcb4b7bb2e0fb382a84b7b4c",
+            "FileCRC": 57966996,
+            "FileSize": 7468,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_process_ui_08_heart.bundle",
+            "UnityCRC": 4217200594,
+            "FileHash": "ccc0930d893cbea39a6ceb5ff12793e4",
+            "FileCRC": 1988727908,
+            "FileSize": 5699,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_art_texture.bundle",
+            "UnityCRC": 2862813825,
+            "FileHash": "f4cb0d30605db10fde8b8200da54e3a7",
+            "FileCRC": 4059607192,
+            "FileSize": 12035,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_assets_hotupdate_storeitems.bundle",
+            "UnityCRC": 1530541010,
+            "FileHash": "074f3841d70480ac1ebddb6b687a9c4c",
+            "FileCRC": 3610922652,
+            "FileSize": 2948,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                5,
+                11,
+                24,
+                30,
+                42,
+                52,
+                53
+            ]
+        },
+        {
+            "BundleName": "share_packages_com_unity_cinemachine_presets_noise.bundle",
+            "UnityCRC": 1215891866,
+            "FileHash": "49b453465189cf954994c6fc08f86e68",
+            "FileCRC": 2432506395,
+            "FileSize": 2268,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_packages_com_unity_inputsystem_inputsystem_plugins_playerinput.bundle",
+            "UnityCRC": 2536506597,
+            "FileHash": "22758a90af135e6e4889abc2299c2467",
+            "FileCRC": 2758051998,
+            "FileSize": 7694,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "share_packages_com_unity_render-pipelines_universal_runtime_materials.bundle",
+            "UnityCRC": 2148574969,
+            "FileHash": "768912d143ac91a3ea1a043d5e9a2c6d",
+            "FileCRC": 2508609350,
+            "FileSize": 2452,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": [
+                53
+            ]
+        },
+        {
+            "BundleName": "unityshaders.bundle",
+            "UnityCRC": 2027441024,
+            "FileHash": "f77537058e9ea0079da2e602b36b928f",
+            "FileCRC": 2246934554,
+            "FileSize": 30456,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        }
+    ]
+}
